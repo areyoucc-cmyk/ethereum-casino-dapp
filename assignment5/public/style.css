@@ -1,0 +1,22 @@
+:root {
+  font: 16px/1.5 system-ui, sans-serif;
+  color: #182623;
+  background: #f0f4f1;
+}
+main { width: min(50rem, calc(100% - 2rem)); margin: 2rem auto; }
+h1, h2, p { margin: 0 0 .65rem; }
+h1 { font-size: clamp(2rem, 7vw, 3rem); line-height: 1.1; }
+h2 { font-size: 1.25rem; }
+section { padding: 1.1rem; margin: 1rem 0; border: 1px solid #c7d4ca; border-radius: .6rem; background: #fff; }
+dl, form { display: grid; grid-template-columns: repeat(auto-fit, minmax(8rem, 1fr)); gap: .75rem; }
+dl { margin: .75rem 0 1rem; }
+dt { color: #465b54; }
+dd { margin: 0; font-size: 1.12rem; font-weight: 650; }
+label { display: grid; gap: .3rem; }
+input, select, button { min-height: 2.5rem; border-radius: .35rem; font: inherit; }
+input, select { min-width: 0; border: 1px solid #768984; padding: 0 .45rem; background: white; }
+button { align-self: end; border: 0; background: #1e5549; color: white; padding: 0 .55rem; cursor: pointer; }
+button:disabled { background: #536560; cursor: default; }
+#message, #contract { overflow-wrap: anywhere; }
+#message { font-weight: 600; }
+#contract { color: #465b54; font-size: .9rem; }

@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Casino Cloud Lab</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Casino Cloud Lab</h1>
+      <p id="network">Connecting to the lab chain…</p>
+      <p>Choose a number from 1 to 10. The round closes after 100 bets. The lab uses test ETH.</p>
+    </header>
+    <section aria-labelledby="round-title">
+      <h2 id="round-title">Current round</h2>
+      <dl>
+        <div><dt>Round</dt><dd id="round">—</dd></div>
+        <div><dt>Bets</dt><dd id="bets">—</dd></div>
+        <div><dt>Pool</dt><dd id="pool">—</dd></div>
+        <div><dt>Minimum</dt><dd id="minimum">—</dd></div>
+      </dl>
+      <form id="bet-form">
+        <label>Demo account <select name="account" required></select></label>
+        <label>Number <input name="number" type="number" min="1" max="10" step="1" value="7" required></label>
+        <label>Stake in test ETH <input name="stake" type="text" inputmode="decimal" value="0.1" required></label>
+        <button type="submit" disabled>Place bet</button>
+      </form>
+    </section>
+    <section aria-labelledby="claim-title">
+      <h2 id="claim-title">Claim a prize</h2>
+      <p id="last-round">No completed rounds yet.</p>
+      <form id="claim-form">
+        <label>Demo account <select name="account" required></select></label>
+        <label>Round <input name="round" type="number" min="1" step="1" required></label>
+        <button type="submit" disabled>Claim prize</button>
+      </form>
+    </section>
+    <p id="message" role="status" aria-live="polite"></p>
+    <p id="contract"></p>
+  </main>
+</body>
+</html>

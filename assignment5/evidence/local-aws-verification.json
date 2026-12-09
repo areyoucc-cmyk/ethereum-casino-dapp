@@ -1,0 +1,15 @@
+{
+  "platform": "aws",
+  "chainId": 31337,
+  "contract": "0xeE5307E47c3bF812B670dC33e02E2B9C43a81213",
+  "deploymentTx": "0x311d284eaaa04648fc04e19ceb97ebc12bffec73e143b7affb739776e1bff6c2",
+  "settlementTx": "0x07d4b8f067a271d93df46d732a3e4cf5c1a48431e3d5bad03337e05d6f3aefcf",
+  "claimTx": "0xbc5b8549b08d46a20915a4c230cb8cea31871e9ab2e175798381178224a79d5d",
+  "round": {
+    "round": 1,
+    "number": 9,
+    "winners": 10,
+    "prize": "1.0",
+    "pool": "10.0"
+  }
+}

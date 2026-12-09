@@ -1,0 +1,15 @@
+{
+  "platform": "gcp",
+  "chainId": 31338,
+  "contract": "0x3B3244Be934dfED3cc86b48f9722D3cAB0A28197",
+  "deploymentTx": "0xc74001fef9d996b2b38ea478c9db7c6ac46fa077eb948378ddf818e323392260",
+  "settlementTx": "0xc914b4a4ab8e711285e50545d65022f6ccf0057819adfb4f847b2f15a8b7c12d",
+  "claimTx": "0x200e3de94b6a9e50d22bd7ffc3c309e4ac7a2c0a911b79ba55378b94e4eb3cfd",
+  "round": {
+    "round": 1,
+    "number": 4,
+    "winners": 10,
+    "prize": "1.0",
+    "pool": "10.0"
+  }
+}

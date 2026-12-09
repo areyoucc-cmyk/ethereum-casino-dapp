@@ -1,0 +1,12 @@
+✔ aws: deploy, place 100 bets, settle on-chain and claim (8252.312504ms)
+ℹ {"platform":"aws","chainId":31337,"contract":"0xBe3c2a90Db0EF8502f359143FCAe2D30238D6Ae7","deployment":"0xe457790f83696a1ccb6a3506be84737eec9a004bccf6ef7808bfa07a63643337","firstBet":"0xab1911754d0d4ab3915075f5ca5bfddcdf84fa26002479caaffc2e4cfd997213","settlement":"0x9f1e02dfe79de49f41772df00edefb614703c61c6721683dbb4f9e4703d48b90","prizeClaim":"0x996e7331318a171f132231b5d9e00c0e2ed5dd59551213d4e5306b0fe57125d9","round":{"round":1,"number":7,"winners":40,"prize":"0.25","pool":"10.0"}}
+✔ gcp: deploy, place 100 bets, settle on-chain and claim (7580.526842ms)
+ℹ {"platform":"gcp","chainId":31338,"contract":"0xf014B201a17a787306AB1B4401D03bCe8f80d9D2","deployment":"0x44183efdbfdc89eae2073298072419dac21c118ae42428e2fee9a1276969ad1f","firstBet":"0xd20bd4c8b96a06e49c236f6effef06f02a41194892b0604a103519046d1fcc49","settlement":"0x92dd74f438224474806b33253a5fc9066b2a4e8b71a297ff413b71ef6e37ee42","prizeClaim":"0x40f0f09ca72b5d5e42ccdfa76b67166ee1fff050fe3c5b35866a3a0224be275d","round":{"round":1,"number":7,"winners":40,"prize":"0.25","pool":"10.0"}}
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 16860.226301
