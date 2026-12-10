@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import { start } from './server.mjs';
 
-for (const [platform, chainId] of [['aws', 31337], ['gcp', 31338]]) {
+for (const [platform, chainId] of [['aws', 31337], ['gcp', 31338], ['azure', 31339]]) {
   test(platform + ': deploy, place 100 bets, settle on-chain and claim', async (t) => {
     const service = await start({ platform, port: 0, drawNumber: () => 7 });
     t.after(() => service.close());
