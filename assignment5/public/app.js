@@ -2,7 +2,7 @@ const byId = (id) => document.getElementById(id);
 const betForm = byId('bet-form');
 const claimForm = byId('claim-form');
 const buttons = document.querySelectorAll('button');
-const labels = { local: 'Local lab', aws: 'AWS profile', gcp: 'Google Cloud profile' };
+const labels = { local: 'Local lab', aws: 'AWS profile', gcp: 'Google Cloud profile', azure: 'Azure profile' };
 let ready = false;
 let busy = false;
 
