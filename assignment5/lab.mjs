@@ -4,7 +4,7 @@ import ganache from 'ganache';
 import solc from 'solc';
 import { BrowserProvider, ContractFactory, formatEther, parseEther } from 'ethers';
 
-export const profiles = { local: 31336, aws: 31337, gcp: 31338 };
+export const profiles = { local: 31336, aws: 31337, gcp: 31338, azure: 31339 };
 
 function compile() {
   const source = readFileSync(new URL('./Casino.sol', import.meta.url), 'utf8');
@@ -22,7 +22,7 @@ function compile() {
 
 export async function createLab(platform, drawNumber = () => randomInt(1, 11)) {
   const chainId = profiles[platform];
-  if (!Number.isInteger(chainId)) throw new Error('PLATFORM must be local, aws or gcp');
+  if (!Number.isInteger(chainId)) throw new Error('PLATFORM must be local, aws, gcp or azure');
   const artifact = compile();
   const chain = ganache.provider({
     chain: { chainId, hardfork: 'shanghai' },
