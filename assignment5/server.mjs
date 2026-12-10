@@ -1,3 +1,4 @@
+import { timingSafeEqual } from 'node:crypto';
 import { createServer } from 'node:http';
 import { readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
@@ -42,7 +43,7 @@ async function readRequest(req) {
   return body;
 }
 
-export async function start({ platform = 'local', host = '127.0.0.1', port = 8080, drawNumber } = {}) {
+export async function start({ platform = 'local', host = '127.0.0.1', port = 8080, drawNumber, password = process.env.LAB5_HTTP_PASSWORD } = {}) {
   const lab = await createLab(platform, drawNumber);
   let queue = Promise.resolve();
   function run(operation) {
@@ -51,7 +52,15 @@ export async function start({ platform = 'local', host = '127.0.0.1', port = 808
     return result;
   }
 
+  const authorization = password ? Buffer.from('Basic ' + Buffer.from('lab:' + password).toString('base64')) : null;
   const server = createServer(async (req, res) => {
+    if (authorization) {
+      const provided = Buffer.from(req.headers.authorization ?? '');
+      if (provided.length !== authorization.length || !timingSafeEqual(provided, authorization)) {
+        res.setHeader('WWW-Authenticate', 'Basic realm="Casino Cloud Lab"');
+        return reply(res, 401, { error: 'Lab credentials are required.' });
+      }
+    }
     try {
       const path = new URL(req.url, 'http://localhost').pathname;
       if (req.method === 'GET' && Object.hasOwn(files, path)) {
