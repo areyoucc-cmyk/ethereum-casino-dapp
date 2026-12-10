@@ -44,3 +44,25 @@ Open http://127.0.0.1:8080. The tests create new chains for the AWS and Google p
    ```
 
    Save each output with the matching console instance name or screenshot. The screenshot and output together identify where the experiment ran. A GitHub link documents code, and the console plus activity log documents the deployment.
+
+## Deploy on Azure Virtual Machines
+
+Use an Ubuntu 24.04 LTS x86-64 VM with the same Docker installation as above.
+In the assignment5 directory on the VM, run:
+
+```sh
+sudo bash deploy.sh azure
+sudo docker exec casino-lab5 node verify.mjs http://127.0.0.1:8080 azure
+```
+
+The Azure lab profile uses chain ID 31339. Save the verification output alongside
+the Azure VM overview to record the hosting platform and the transaction results.
+
+## Azure App Service
+
+For an HTTPS deployment on App Service, use the built-in Node.js 24 runtime
+and the existing `npm start` command. Set `HOST=0.0.0.0`, `PLATFORM=azure`,
+and `UWS_USE_FALLBACK=1` in the web app settings. Supply
+`LAB5_HTTP_PASSWORD` as a private setting to protect the lab with HTTP Basic
+authentication, and use the same environment variable for `verify.mjs`.
+Keep HTTPS enabled. The basic-auth username is `lab`.
