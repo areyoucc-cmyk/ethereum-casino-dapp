@@ -2,8 +2,8 @@
 set -euo pipefail
 
 case "${1:-}" in
-  aws|gcp) platform="$1" ;;
-  *) echo "Usage: bash deploy.sh aws|gcp" >&2; exit 2 ;;
+  aws|gcp|azure) platform="$1" ;;
+  *) echo "Usage: bash deploy.sh aws|gcp|azure" >&2; exit 2 ;;
 esac
 cd -- "$(dirname -- "${BASH_SOURCE[0]}")"
 
